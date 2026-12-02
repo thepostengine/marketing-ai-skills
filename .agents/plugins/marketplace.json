@@ -1,0 +1,47 @@
+{
+  "name": "marketing-ai-skills",
+  "interface": {
+    "displayName": "Marketing AI Skills"
+  },
+  "plugins": [
+    {
+      "name": "viral-hook-generator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Le-moteur-du-contenu/viral-hook-generator.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hookpsychology",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Le-moteur-du-contenu/marketing-psychology-hooks.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tiktok-hook-generator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Le-moteur-du-contenu/tiktok-hook-generator.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
