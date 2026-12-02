@@ -1,6 +1,6 @@
 {
   "name": "marketing-ai-skills",
-  "description": "A collection of free, specialized AI skills for social media marketing, content creation and online business.",
+  "description": "Free AI skills for marketers, content creators, agencies and e-commerce brands. Built by The Post Engine.",
   "owner": {
     "name": "Le Moteur du Contenu"
   },
@@ -9,7 +9,7 @@
       "name": "viral-hook-generator",
       "source": {
         "source": "github",
-        "repo": "Le-moteur-du-contenu/viral-hook-generator"
+        "repo": "thepostengine/viral-hook-generator"
       },
       "description": "Generate, rewrite, and evaluate social media openings. Choose from original hook frameworks, tune each opening to the platform and language, and keep claims tied to what the content can show.",
       "version": "0.1.0"
@@ -18,7 +18,7 @@
       "name": "hookpsychology",
       "source": {
         "source": "github",
-        "repo": "Le-moteur-du-contenu/marketing-psychology-hooks"
+        "repo": "thepostengine/marketing-psychology-hooks"
       },
       "description": "Turn plausible audience friction into grounded social openings and design an honest comparison between two framings.",
       "version": "0.1.0"
@@ -27,7 +27,7 @@
       "name": "tiktok-hook-generator",
       "source": {
         "source": "github",
-        "repo": "Le-moteur-du-contenu/tiktok-hook-generator"
+        "repo": "thepostengine/tiktok-hook-generator"
       },
       "description": "Build an actionable short-form opening from the given footage, with a clear first frame, speech, on-screen context, and a credible payoff.",
       "version": "0.1.0"

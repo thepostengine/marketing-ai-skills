@@ -4,7 +4,7 @@ Developer: Le Moteur du Contenu.
 
 Support and security contact: support@thepostengine.com.
 
-This page describes the Marketing AI Skills catalog and the three published skills. It does not claim that no data is processed anywhere.
+This page describes The Post Engine — Marketing AI Skills catalog and the three published skills. It does not claim that no data is processed anywhere.
 
 ## What these skills do
 

@@ -1,14 +1,14 @@
 {
   "name": "marketing-ai-skills",
   "interface": {
-    "displayName": "Marketing AI Skills"
+    "displayName": "The Post Engine — Marketing AI Skills"
   },
   "plugins": [
     {
       "name": "viral-hook-generator",
       "source": {
         "source": "url",
-        "url": "https://github.com/Le-moteur-du-contenu/viral-hook-generator.git",
+        "url": "https://github.com/thepostengine/viral-hook-generator.git",
         "ref": "main"
       },
       "policy": {
@@ -21,7 +21,7 @@
       "name": "hookpsychology",
       "source": {
         "source": "url",
-        "url": "https://github.com/Le-moteur-du-contenu/marketing-psychology-hooks.git",
+        "url": "https://github.com/thepostengine/marketing-psychology-hooks.git",
         "ref": "main"
       },
       "policy": {
@@ -34,7 +34,7 @@
       "name": "tiktok-hook-generator",
       "source": {
         "source": "url",
-        "url": "https://github.com/Le-moteur-du-contenu/tiktok-hook-generator.git",
+        "url": "https://github.com/thepostengine/tiktok-hook-generator.git",
         "ref": "main"
       },
       "policy": {
