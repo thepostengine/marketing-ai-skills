@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Marketing AI Skills</title><meta name="description" content="A collection of free, specialized AI skills for social media marketing, content creation and online business."><style>
+:root { color-scheme: light; --ink:#24183f; --muted:#5d5678; --line:#e6e0f5; --violet:#6d4aff; --paper:#fff; }
+* { box-sizing: border-box; }
+body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.45 "Segoe UI", sans-serif; }
+header, .tools, #cards, footer { width:min(1080px, calc(100% - 32px)); margin-inline:auto; }
+.hero { display:flex; gap:18px; align-items:center; padding:32px 0 8px; }
+.hero img, .card > img { border-radius:22px; }
+h1 { margin:0; font-size:2.2rem; letter-spacing:-.04em; }
+.eyebrow { margin:0; color:var(--violet); font-weight:700; }
+.tools { display:grid; gap:12px; margin:18px auto; }
+.filters, .links { display:flex; flex-wrap:wrap; gap:8px; }
+button, input { font:inherit; }
+input { width:100%; border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
+button { border:1px solid var(--line); background:#fff; border-radius:999px; padding:8px 12px; cursor:pointer; }
+button[aria-pressed="true"] { background:var(--violet); color:#fff; border-color:var(--violet); }
+#cards { display:grid; gap:16px; }
+.card { display:grid; grid-template-columns:72px 1fr; gap:16px; border:1px solid var(--line); border-radius:24px; padding:16px; }
+.card h2 { margin:0 0 6px; font-size:1.25rem; }
+.category { margin:0; color:var(--violet); font-size:.85rem; font-weight:700; }
+figure { margin:12px 0; }
+figure img { width:100%; border-radius:16px; border:1px solid var(--line); }
+figcaption, .pending, footer { color:var(--muted); }
+#count { margin:0; font-weight:700; }
+footer { padding:28px 0 40px; }
+@media (max-width: 700px) { .hero, .card { grid-template-columns:1fr; } h1 { font-size:1.7rem; } }
+</style></head><body><header class="hero"><img src="assets/marketplace-icon.png" alt="" width="88" height="88"><div><p class="eyebrow">Free AI skills</p><h1>Marketing AI Skills</h1><p>A collection of free, specialized AI skills for social media marketing, content creation and online business.</p></div></header><div class="tools"><label>Search <input id="search" type="search" placeholder="Name, keyword, or description"></label><div class="filters"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="Social Media Marketing">Social Media Marketing</button><button type="button" data-filter="Marketing Psychology">Marketing Psychology</button><button type="button" data-filter="Short-Form Video">Short-Form Video</button></div><p id="count">3 published skills</p></div><div id="cards"><article class="card" data-category="Social Media Marketing" data-search="viral hook generator free ai viral hook generator for social media generate up to 50 personalized hooks using 112 creative frameworks, source analysis and editorial evaluation. social media marketing viral-hook-generator social media hook generator short-form video hooks rewrite social media hooks generate first lines for a business post from a real draft or content brief. compare short-video openings with different first shots and supported payoffs. localize a batch of drafts and see where an editorial rewrite improves the promise."><img src="assets/viral-hook-generator.png" alt="" width="72" height="72"><div><p class="category">Social Media Marketing</p><h2>Free AI Viral Hook Generator for Social Media</h2><p>Generate up to 50 personalized hooks using 112 creative frameworks, source analysis and editorial evaluation.</p><ul><li>Generate first lines for a business post from a real draft or content brief.</li><li>Compare short-video openings with different first shots and supported payoffs.</li><li>Localize a batch of drafts and see where an editorial rewrite improves the promise.</li></ul><figure><img src="previews/viral-hook-generator.png" alt="Demonstration dashboard for Viral Hook Generator"><figcaption>Demonstration dashboard from template review. It is not a live customer result and it does not run the skill.</figcaption></figure><p class="links"><a href="https://github.com/Le-moteur-du-contenu/viral-hook-generator">GitHub</a> <a href="https://github.com/Le-moteur-du-contenu/viral-hook-generator/releases/download/v0.1.0/github.zip">Download v0.1.0</a></p><p class="pending">Skills.sh indexing is pending. No listing URL was verified.</p><label>Skills CLI <input readonly value="npx skills add Le-moteur-du-contenu/viral-hook-generator --skill viral-hook-generator -a cursor -a codex -a claude-code"></label><button type="button" data-copy="npx skills add Le-moteur-du-contenu/viral-hook-generator --skill viral-hook-generator -a cursor -a codex -a claude-code">Copy Skills CLI command</button><label>Claude marketplace <input readonly value="claude plugin install viral-hook-generator@marketing-ai-skills"></label><button type="button" data-copy="claude plugin install viral-hook-generator@marketing-ai-skills">Copy marketplace command</button></div></article><article class="card" data-category="Marketing Psychology" data-search="hookpsychology hookpsychology — marketing psychology ai hook generator generate psychology-based marketing hooks using audience motivations, supporting evidence and creative experiments. marketing psychology hookpsychology audience motivation in copy behavioral framing for hooks map specific buyer hesitation to a hook people can act on. compare two framings while keeping the offer and evidence steady."><img src="assets/hookpsychology.png" alt="" width="72" height="72"><div><p class="category">Marketing Psychology</p><h2>HookPsychology — Marketing Psychology AI Hook Generator</h2><p>Generate psychology-based marketing hooks using audience motivations, supporting evidence and creative experiments.</p><ul><li>Map specific buyer hesitation to a hook people can act on.</li><li>Compare two framings while keeping the offer and evidence steady.</li></ul><figure><img src="previews/hookpsychology.png" alt="Demonstration dashboard for HookPsychology"><figcaption>Demonstration dashboard from template review. It is not a live customer result and it does not run the skill.</figcaption></figure><p class="links"><a href="https://github.com/Le-moteur-du-contenu/marketing-psychology-hooks">GitHub</a> <a href="https://github.com/Le-moteur-du-contenu/marketing-psychology-hooks/releases/download/v0.1.0/github.zip">Download v0.1.0</a></p><p class="pending">Skills.sh indexing is pending. No listing URL was verified.</p><label>Skills CLI <input readonly value="npx skills add Le-moteur-du-contenu/marketing-psychology-hooks --skill hookpsychology -a cursor -a codex -a claude-code"></label><button type="button" data-copy="npx skills add Le-moteur-du-contenu/marketing-psychology-hooks --skill hookpsychology -a cursor -a codex -a claude-code">Copy Skills CLI command</button><label>Claude marketplace <input readonly value="claude plugin install hookpsychology@marketing-ai-skills"></label><button type="button" data-copy="claude plugin install hookpsychology@marketing-ai-skills">Copy marketplace command</button></div></article><article class="card" data-category="Short-Form Video" data-search="tiktok hook generator free ai tiktok hook generator — viral video hooks generate up to 50 tiktok opening storyboards with first-second hooks, text overlays and practical filming instructions. short-form video tiktok-hook-generator tiktok first frame ideas tiktok opening storyboard turn a given clip into a timed opening board. develop distinct first-frame actions for one product demo."><img src="assets/tiktok-hook-generator.png" alt="" width="72" height="72"><div><p class="category">Short-Form Video</p><h2>Free AI TikTok Hook Generator — Viral Video Hooks</h2><p>Generate up to 50 TikTok opening storyboards with first-second hooks, text overlays and practical filming instructions.</p><ul><li>Turn a given clip into a timed opening board.</li><li>Develop distinct first-frame actions for one product demo.</li></ul><figure><img src="previews/tiktok-hook-generator.png" alt="Demonstration dashboard for TikTok Hook Generator"><figcaption>Demonstration dashboard from template review. It is not a live customer result and it does not run the skill.</figcaption></figure><p class="links"><a href="https://github.com/Le-moteur-du-contenu/tiktok-hook-generator">GitHub</a> <a href="https://github.com/Le-moteur-du-contenu/tiktok-hook-generator/releases/download/v0.1.0/github.zip">Download v0.1.0</a></p><p class="pending">Skills.sh indexing is pending. No listing URL was verified.</p><label>Skills CLI <input readonly value="npx skills add Le-moteur-du-contenu/tiktok-hook-generator --skill tiktok-hook-generator -a cursor -a codex -a claude-code"></label><button type="button" data-copy="npx skills add Le-moteur-du-contenu/tiktok-hook-generator --skill tiktok-hook-generator -a cursor -a codex -a claude-code">Copy Skills CLI command</button><label>Claude marketplace <input readonly value="claude plugin install tiktok-hook-generator@marketing-ai-skills"></label><button type="button" data-copy="claude plugin install tiktok-hook-generator@marketing-ai-skills">Copy marketplace command</button></div></article></div><p id="empty" hidden>No published skill matches that search.</p><footer><p>Built by <a href="https://thepostengine.com/?utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=viral_hook_generator&amp;utm_term=viral_hook_generator">The Post Engine</a> · <a href="https://www.onliners.club/?utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=viral_hook_generator&amp;utm_term=viral_hook_generator">Onliners Club</a>. Copyright © 2026 Le Moteur du Contenu.</p><p>Support: <a href="mailto:support@thepostengine.com">support@thepostengine.com</a>. <a href="privacy.html">Privacy</a>.</p><p>This catalog only links to published skills. It does not generate hooks, videos, or scores.</p></footer><script>
+(function () {
+  var search = document.getElementById('search');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var count = document.getElementById('count');
+  var empty = document.getElementById('empty');
+  var filter = 'all';
+  function apply() {
+    var query = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var matchesFilter = filter === 'all' || card.getAttribute('data-category') === filter;
+      var matchesQuery = !query || (card.getAttribute('data-search') || '').indexOf(query) !== -1;
+      var show = matchesFilter && matchesQuery;
+      card.hidden = !show;
+      if (show) visible += 1;
+    });
+    count.textContent = visible + ' published skill' + (visible === 1 ? '' : 's');
+    empty.hidden = visible !== 0;
+  }
+  document.addEventListener('click', function (event) {
+    var button = event.target.closest('button');
+    if (!button) return;
+    if (button.hasAttribute('data-filter')) {
+      filter = button.getAttribute('data-filter');
+      Array.prototype.forEach.call(document.querySelectorAll('[data-filter]'), function (item) {
+        item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
+      });
+      apply();
+    }
+    var text = button.getAttribute('data-copy');
+    if (text && navigator.clipboard) navigator.clipboard.writeText(text);
+  });
+  search.addEventListener('input', apply);
+  apply();
+})();
+</script></body></html>
